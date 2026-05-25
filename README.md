@@ -27,7 +27,7 @@ Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Aru
 - 🎓 **ECE undergrad** with a Minor in **Computer Science**
 - 💡 Interested in **Frontend Development**, **DSA**, and **Full-Stack Web Development**
 - 🏆 **2nd Runner-Up** at Codathon — Addovedi Tech Fest, NIT AP (2025)
-- 🧠 **400+ LeetCode problems** solved across data structures, algorithms & optimization
+- 🧠 **500+ LeetCode problems** solved across data structures, algorithms & optimization
 - 📍 Based in India | Open to internships & collaborations
 
 ---
