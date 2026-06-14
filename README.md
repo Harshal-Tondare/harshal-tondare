@@ -20,13 +20,18 @@
 
 ## 👨‍💻 About Me
 
-Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Arunachal Pradesh**, passionate about building clean, functional web experiences and solving challenging algorithmic problems.
+<img align="right" width="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-tondare&theme=midnight-purple&hide_border=true&layout=compact&langs_count=5" />
 
-- 🎓 **ECE undergrad** with a Minor in **Computer Science**
-- 💡 Interested in **Frontend Development**, **DSA**, and **Full-Stack Web Development**
-- 🏆 **2nd Runner-Up** at Codathon — Addovedi Tech Fest, NIT AP (2025)
-- 🧠 **500+ LeetCode problems** solved across data structures, algorithms & optimization
-- 📍 Based in India | Open to internships & collaborations
+I'm **Harshal Tondare**, a pre-final year **B.Tech ECE** student at **NIT Arunachal Pradesh** with a Minor in Computer Science.
+
+I build full-stack web applications and love tackling hard algorithmic problems — from crafting clean UIs in React to designing NLP pipelines that parse 50-page legal documents.
+
+🎓 &nbsp; NIT Arunachal Pradesh · CGPA **9.14**
+🏆 &nbsp; Google Big Code 2026 **Finalist**
+⚡ &nbsp; 600+ LeetCode · Contest Rating **1560**
+📍 &nbsp; India · **Open to SDE Internships**
+
+<br clear="right"/>
 
 ---
 
@@ -34,27 +39,7 @@ Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Aru
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=c,cpp,js,python,html,css,mysql&theme=dark&perline=7" />
-
-<br/><br/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark&perline=7" />
-
-<br/><br/>
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb&theme=dark&perline=7" />
-
-<br/><br/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=c,cpp,js,python,html,css,mysql,react,redux,tailwind,nodejs,express,fastapi,mongodb,git,github,vscode,postman&theme=dark&perline=9" />
 
 </div>
 
@@ -62,63 +47,76 @@ Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Aru
 
 ## 🚀 Featured Projects
 
-### 🛡️ [InsureIQ — AI-Powered Insurance Platform](https://github.com/Harshal-Tondare)
-> Intelligent platform that simplifies insurance selection using AI recommendations & policy comparisons.
+### 🛡️ [InsureIQ — AI Insurance Policy Analyser](https://github.com/Harshal-Tondare)
 
-- Full-stack architecture with React frontend & Node/Express backend
-- AI-driven recommendation engine integrated via REST APIs
-- Secure auth, policy management & fully responsive dashboard
-- `React` `Redux` `Node.js` `MongoDB` `Express`
+> Scans 50-page insurance policy PDFs end-to-end and returns a structured verdict with clause-level citations — built for the Google Big Code 2026 hackathon.
 
----
+| Layer | What it does |
+|:---|:---|
+| 📄 **OCR + Extraction** | Digitises scanned PDFs page-by-page using OCR, preserving layout & structure |
+| 🔍 **Regex + NLP Pipeline** | Extracts clauses, exclusions & conditions using regex patterns + NLP entity recognition |
+| ⚖️ **Verdict Engine** | Returns `Approve` / `Partial Approve` / `Reject` with **Clause ID** and **exact text citation** |
+| 🌐 **API Layer** | FastAPI backend serving structured JSON results to any frontend or integration |
 
-### 🎯 [Addovedi — Tech Fest Platform](https://github.com/Harshal-Tondare)
-> Official event portal for NIT Arunachal Pradesh's annual tech fest.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-spaCy-09A3D5?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-Tesseract-red?style=flat-square)
+![Regex](https://img.shields.io/badge/Regex-Pattern%20Engine-6E40C9?style=flat-square)
 
-- Dynamic event listings, registration flow & live countdown timers
-- Mobile-first responsive design with smooth animations
-- Clean component-based React architecture
-- `React` `CSS3` `JavaScript`
+[View Repo →](https://github.com/Harshal-Tondare)
 
 ---
 
 ### 🔷 [NEXUS — Interactive Consultancy Platform](https://github.com/Harshal-Tondare)
-> A responsive consultancy landing page with polished UX and dynamic interactions.
 
-- Structured navigation and organized service showcases using semantic **HTML5 & CSS3**
-- Smooth scrolling, content reveals, and dynamic hover effects for an engaging experience
-- `HTML5` `CSS3` `JavaScript` `Git`
+> A high-conversion consultancy landing page built with polished UX and dynamic interactions.
 
----
+- Semantic **HTML5/CSS3** architecture with well-organised service showcases
+- Smooth scrolling, scroll-reveal animations & dynamic hover effects throughout
+- Pixel-perfect responsive design across all screen sizes
 
-### 🌤️ [Weather App](https://github.com/Harshal-Tondare)
-> Real-time weather forecasting with live API integration.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- Fetches live meteorological data using the **Fetch API** and REST endpoints
-- Fully responsive UI that adapts seamlessly across desktop and mobile
-- `JavaScript` `REST API` `JSON` `CSS3`
+[View Repo →](https://github.com/Harshal-Tondare)
 
 ---
 
-### ✈️ [Tourist Website](https://github.com/Harshal-Tondare)
-> A vibrant travel portal showcasing destinations with modern UI design.
+### 🎯 [Addovedi — Tech Fest Portal](https://github.com/Harshal-Tondare)
 
-- Dynamic card-based layout to showcase destinations and travel packages
-- Responsive typography and immersive layout built with **Flexbox/Grid**
-- `HTML5` `CSS3` `Flexbox` `Grid` `Responsive Design`
+> Official event portal for NIT Arunachal Pradesh's annual tech fest — Addovedi.
+
+- Dynamic event listings, registration flow & live countdown timers per event
+- Mobile-first responsive design with component-based React architecture
+- Smooth transitions and immersive visual design for the fest experience
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+[View Repo →](https://github.com/Harshal-Tondare)
 
 ---
 
-## 📊 GitHub Stats
+### 🗂️ More Repositories
+
+[![Weather App](https://img.shields.io/badge/🌤️%20Weather%20App-REST%20API%20%2B%20JS-20232A?style=flat-square)](https://github.com/Harshal-Tondare)
+[![Tourist Website](https://img.shields.io/badge/✈️%20Tourist%20Website-HTML%2FCSS%2FGrid-1572B6?style=flat-square)](https://github.com/Harshal-Tondare)
+[![See All →](https://img.shields.io/badge/See%20All%20Repos-181717?style=flat-square&logo=github)](https://github.com/Harshal-Tondare?tab=repositories)
+
+---
+
+## 📊 Stats
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&theme=algolia&hide_border=true&count_private=true&show_icons=true)](https://github.com/harshal-tondare)
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&show_icons=true&hide_border=true&count_private=true&title_color=A78BFA&icon_color=7C83FD&text_color=FFFFFF&bg_color=0d1117&ring_color=A78BFA&hide_title=true" alt="GitHub Stats" />
 
-<br/>
+<br/><br/>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0)
-
+<img src="https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0" alt="LeetCode Stats" />
 
 </div>
 
@@ -126,20 +124,34 @@ Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Aru
 
 ## 🏅 Achievements
 
-| 🏆 Achievement | 📅 Year |
-|---|---|
-| 🌐 Google Big Code 2026 — Finalist | 2026 |
-| 🥉 2nd Runner-Up — Codathon, Addovedi Tech Fest (NIT AP) | 2025 |
-| ⚡ 600+ problems on LeetCode · Contest Rating **1560** | Ongoing |
-| 🎓 CGPA: **9.14** at NIT Arunachal Pradesh | Ongoing |
+<div align="center">
+
+| &nbsp; | Achievement | Year |
+|:---:|:---|:---:|
+| 🌐 | **Google Big Code 2026 — Finalist** | 2026 |
+| 🥉 | **2nd Runner-Up · Codathon, Addovedi Tech Fest (NIT AP)** | 2025 |
+| ⚡ | **600+ LeetCode problems · Contest Rating 1560** | Ongoing |
+| 🎓 | **CGPA 9.14 / 10 · NIT Arunachal Pradesh** | Ongoing |
+
+</div>
 
 ---
 
-## 📬 Get In Touch
+## 📬 Let's Connect
 
-I'm always open to discussing **projects**, **internships**, or just **geeking out over code**.
+<div align="center">
 
-📧 **harshaltondare03@gmail.com** · 📱 **6909906316**
+I'm always open to discussing **projects**, **internships**, or just geeking out over code.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshal-tondare)
+&nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-harshaltondare03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaltondare03@gmail.com)
+&nbsp;
+[![Phone](https://img.shields.io/badge/Call-+91%206909906316-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+916909906316)
+
+</div>
 
 ---
 
@@ -147,6 +159,10 @@ I'm always open to discussing **projects**, **internships**, or just **geeking o
 
 *"First, solve the problem. Then, write the code."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=Harshal-Tondare&color=blueviolet&style=flat-square)
+&nbsp;
+
+![Profile Views](https://komarev.com/ghpvc/?username=Harshal-Tondare&color=A78BFA&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer&animation=twinkling" width="100%"/>
