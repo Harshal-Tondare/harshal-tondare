@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=140&section=header&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&text=HARSHAL%20TONDARE&fontSize=52&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&desc=Full%20Stack%20Web%20Developer%20%E2%80%A2%20NIT%20Arunachal%20Pradesh&descAlign=50&descAlignY=64&descSize=15&descColor=A78BFA&animation=fadeIn&section=header" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&fontColor=FFFFFF&height=100&text=HARSHAL%20TONDARE&fontSize=54&fontAlign=50&fontAlignY=55&desc=Full%20Stack%20Web%20Developer&descAlign=50&descAlignY=80&descSize=16&animation=fadeIn" width="88%" style="border-radius:16px"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=700&color=7C83FD&center=true&vCenter=true&width=460&lines=Building+scalable+full-stack+applications;Google+Big+Code+2026+%E2%80%94+Finalist;600%2B+LeetCode+%7C+Contest+Rating+1560;CGPA+9.14+%7C+Open+to+SDE+Internships" alt="Roles" />
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=700&color=A78BFA&center=true&vCenter=true&width=480&lines=Building+scalable+full-stack+applications;Google+Big+Code+2026+%E2%80%94+Finalist;600%2B+LeetCode+%7C+Contest+Rating+1560;NIT+Arunachal+Pradesh+%7C+CGPA+9.14;Open+to+SDE+Internships" alt="Roles" />
-
-<br/><br/>
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshal-tondare)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Harshal-03)
@@ -37,11 +33,28 @@ I build full-stack web applications and love tackling hard algorithmic problems 
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,js,python,html,css,mysql,react,redux,tailwind,nodejs,express,fastapi,mongodb,git,github,vscode,postman&theme=dark&perline=9" />
-
-</div>
+<table align="center" border="0" cellspacing="0" cellpadding="6">
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=c,cpp,js,python,html,css,mysql&theme=dark" height="28"/></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark" height="28"/></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="28"/></td>
+</tr>
+<tr>
+<td><b>Database</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" height="28"/></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" height="28"/></td>
+</tr>
+</table>
 
 ---
 
@@ -113,6 +126,10 @@ I build full-stack web applications and love tackling hard algorithmic problems 
 <div align="center">
 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&show_icons=true&hide_border=true&count_private=true&title_color=A78BFA&icon_color=7C83FD&text_color=FFFFFF&bg_color=0d1117&ring_color=A78BFA&hide_title=true" alt="GitHub Stats" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshal-tondare&bg_color=0d1117&color=A78BFA&line=7C83FD&point=ffffff&area=true&area_color=7C83FD&hide_border=true&radius=8" width="100%" alt="GitHub Activity Graph"/>
 
 <br/><br/>
 
