@@ -33,28 +33,17 @@ I build full-stack web applications and love tackling hard algorithmic problems 
 
 ## 🛠️ Tech Stack
 
-<table align="center" border="0" cellspacing="0" cellpadding="6">
-<tr>
-<td><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=c,cpp,js,python,html,css,mysql&theme=dark" height="28"/></td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark" height="28"/></td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="28"/></td>
-</tr>
-<tr>
-<td><b>Database</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" height="28"/></td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" height="28"/></td>
-</tr>
-</table>
+<div align="center">
+
+| | |
+|---:|:---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,js,python,html,css,mysql&theme=dark" height="36"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark" height="36"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="36"/> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" height="36"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" height="36"/> |
+
+</div>
 
 ---
 
@@ -127,9 +116,6 @@ I build full-stack web applications and love tackling hard algorithmic problems 
 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&show_icons=true&hide_border=true&count_private=true&title_color=A78BFA&icon_color=7C83FD&text_color=FFFFFF&bg_color=0d1117&ring_color=A78BFA&hide_title=true" alt="GitHub Stats" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshal-tondare&bg_color=0d1117&color=A78BFA&line=7C83FD&point=ffffff&area=true&area_color=7C83FD&hide_border=true&radius=8" width="100%" alt="GitHub Activity Graph"/>
 
 <br/><br/>
 
