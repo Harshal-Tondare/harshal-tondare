@@ -1,128 +1,210 @@
 <div align="center">
 
-```
-██╗  ██╗ █████╗ ██████╗ ███████╗██╗  ██╗ █████╗ ██╗
-██║  ██║██╔══██╗██╔══██╗██╔════╝██║  ██║██╔══██╗██║
-███████║███████║██████╔╝███████╗███████║███████║██║
-██╔══██║██╔══██║██╔══██╗╚════██║██╔══██║██╔══██║██║
-     ██║  ██║██║  ██║██║  ██║███████║██║  ██║██║  ██║███████╗
-     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
-```
+<!-- Animated top banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=120&section=header" width="100%"/>
 
-### Electronics & Communication Engineering · NIT Arunachal Pradesh
-### Minor in Computer Science · CGPA: 9.19
+<!-- Dot-matrix style name using typing SVG -->
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=42&duration=1&pause=999999&color=00D9FF&center=true&vCenter=true&repeat=false&width=600&height=70&lines=HARSHAL+TONDARE" alt="Harshal Tondare" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshal-tondare)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Harshal-03)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaltondare03@gmail.com)
+<!-- Animated role switcher -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=7C83FD&center=true&vCenter=true&width=500&lines=Frontend+Developer;Full-Stack+Engineer;DSA+Problem+Solver+%7C+600%2B+Solved;Google+Big+Code+2026+Finalist;Building+clean%2C+fast+web+experiences" alt="Roles" />
+
+<br/>
+
+<!-- Quick stat pills -->
+![CGPA](https://img.shields.io/badge/CGPA-9.19%20%2F%2010-00D9FF?style=for-the-badge&labelColor=0d1117)
+![LeetCode](https://img.shields.io/badge/LeetCode-600%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&labelColor=0d1117)
+![Contest](https://img.shields.io/badge/Contest%20Rating-1560-orange?style=for-the-badge&labelColor=0d1117)
+![Google](https://img.shields.io/badge/Google%20Big%20Code-2026%20Finalist-4285F4?style=for-the-badge&logo=google&labelColor=0d1117)
+
+<br/><br/>
+
+<!-- Social links -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshal-tondare)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Harshal-03)
+[![Gmail](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaltondare03@gmail.com)
 
 </div>
 
----
-
-## 👨‍💻 About Me
-
-Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Arunachal Pradesh**, passionate about building clean, functional web experiences and solving challenging algorithmic problems.
-
-- 🎓 **ECE undergrad** with a Minor in **Computer Science**
-- 💡 Interested in **Frontend Development**, **DSA**, and **Full-Stack Web Development**
-- 🏆 **2nd Runner-Up** at Codathon — Addovedi Tech Fest, NIT AP (2025)
-- 🧠 **500+ LeetCode problems** solved across data structures, algorithms & optimization
-- 📍 Based in India | Open to internships & collaborations
+<br/>
 
 ---
 
-## 🛠️ Tech Stack
+## `> whoami`
 
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Frameworks & Runtime**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+```js
+const harshal = {
+  institution : "NIT Arunachal Pradesh",
+  degree      : "B.Tech ECE  +  Minor in Computer Science",
+  cgpa        : 9.19,
+  status      : "Pre-Final Year · Open to Internships",
+  focus       : ["Frontend Dev", "Full-Stack", "DSA & CP"],
+  achievements: [
+    "Google Big Code 2026 — Finalist",
+    "2nd Runner-Up · Codathon, Addovedi Tech Fest (NIT AP)",
+    "600+ LeetCode · Contest Rating 1560",
+  ],
+  contact     : "harshaltondare03@gmail.com"
+};
+```
 
 ---
 
-## 🚀 Featured Projects
-
-### 🔷 [NEXUS — Interactive Consultancy Platform](https://github.com/Harshal-Tondare)
-> A responsive consultancy landing page with polished UX and dynamic interactions.
-
-- Structured navigation and organized service showcases using semantic **HTML5 & CSS3**
-- Smooth scrolling, content reveals, and dynamic hover effects for an engaging experience
-- `HTML5` `CSS3` `JavaScript` `Git`
-
----
-
-### 🌤️ [Weather App](https://github.com/Harshal-Tondare)
-> Real-time weather forecasting with live API integration.
-
-- Fetches live meteorological data using the **Fetch API** and REST endpoints
-- Fully responsive UI that adapts seamlessly across desktop and mobile
-- `JavaScript` `REST API` `JSON` `CSS3`
-
----
-
-### ✈️ [Tourist Website](https://github.com/Harshal-Tondare)
-> A vibrant travel portal showcasing destinations with modern UI design.
-
-- Dynamic card-based layout to showcase destinations and travel packages
-- Responsive typography and immersive layout built with **Flexbox/Grid**
-- `HTML5` `CSS3` `Flexbox` `Grid` `Responsive Design`
-
----
-
-## 📊 GitHub Stats
+## 🛠 Tech Arsenal
 
 <div align="center">
 
-<!-- ![Harshal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshal-tondare&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+### ⬡ Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-tondare&layout=compact&theme=tokyonight&hide_border=true)-->
+<img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,mysql&theme=dark&perline=6" />
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=Nunito&ext=heatmap)
-[![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&theme=algolia&hide_border=true&count_private=true)](https://github.com/harshal-tondare)
+<br/><br/>
 
+### ⬡ Frameworks & Runtime
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark&perline=6" />
+
+<br/><br/>
+
+### ⬡ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=6" />
 
 </div>
+
+---
+
+## 🚀 Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔷 NEXUS — Consultancy Platform
+> Interactive landing page with polished UX
+
+- ✦ Semantic **HTML5/CSS3** architecture with organized service showcases
+- ✦ Smooth scrolling, reveal animations & dynamic hover states
+- ✦ Fully responsive across all viewports
+
+<br/>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[**View Repo →**](https://github.com/Harshal-Tondare)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌤️ Weather App
+> Real-time forecasting with live API integration
+
+- ✦ Live meteorological data via **REST + Fetch API**
+- ✦ Adaptive UI across desktop & mobile seamlessly
+- ✦ Clean JSON data parsing and error handling
+
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+[**View Repo →**](https://github.com/Harshal-Tondare)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✈️ Tourist Website
+> Vibrant travel portal with modern UI
+
+- ✦ Dynamic card layout for destinations & packages
+- ✦ Immersive Flexbox/Grid responsive design
+- ✦ Rich typography and visual storytelling
+
+<br/>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Grid](https://img.shields.io/badge/Flexbox%2FGrid-blueviolet?style=flat-square)
+
+[**View Repo →**](https://github.com/Harshal-Tondare)
+
+</td>
+<td width="50%" valign="top">
+
+<br/><br/><br/>
+
+> 💡 **More projects coming soon.**
+> Currently building with **Node.js + Express** on the backend and levelling up in **full-stack development**.
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/See%20All%20Repos-181717?style=for-the-badge&logo=github)](https://github.com/Harshal-Tondare)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🏅 Achievements
 
-| 🏆 Achievement | 📅 Year |
-|---|---|
-| 2nd Runner-Up — Codathon, Addovedi Tech Fest (NIT AP) | 2025 |
-| Solved 400+ problems on LeetCode | Ongoing |
-| CGPA: 9.19 at NIT Arunachal Pradesh | Ongoing |
+<div align="center">
+
+| &nbsp; | Achievement | Details |
+|:---:|:---|:---|
+| 🌐 | **Google Big Code 2026** | Finalist — Competitive Programming contest by Google |
+| 🥉 | **Codathon · Addovedi Tech Fest** | 2nd Runner-Up · NIT Arunachal Pradesh (2025) |
+| ⚡ | **LeetCode** | 600+ problems solved · Contest Rating **1560** |
+| 🎓 | **Academic Excellence** | CGPA **9.19 / 10** at NIT Arunachal Pradesh |
+
+</div>
 
 ---
 
-## 📬 Get In Touch
-
-I'm always open to discussing **projects**, **internships**, or just **geeking out over code**.
-
-📧 **harshaltondare03@gmail.com** · 📱 **6909906316**
-
----
+## 📊 Stats
 
 <div align="center">
 
-*"First, solve the problem. Then, write the code."*
+<img src="https://github-readme-streak-stats.herokuapp.com?user=harshal-tondare&theme=algolia&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=Harshal-Tondare&color=blueviolet&style=flat-square)
+<br/><br/>
+
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&theme=algolia&hide_border=true&count_private=true&show_icons=true" alt="GitHub Stats" />
+
+<br/><br/>
+
+<img src="https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=Share+Tech+Mono&ext=heatmap" alt="LeetCode Stats" />
 
 </div>
+
+---
+
+## 📬 Let's Connect
+
+<div align="center">
+
+**Open to SDE internships, collaborations, and interesting problems.**
+
+<br/>
+
+[![Email](https://img.shields.io/badge/harshaltondare03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaltondare03@gmail.com)
+&nbsp;
+[![Phone](https://img.shields.io/badge/+91%206909906316-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+916909906316)
+
+<br/>
+
+*"First, solve the problem. Then, write the code."*
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Harshal-Tondare&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
+
+<!-- Animated bottom wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
