@@ -36,25 +36,51 @@ Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Aru
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,mysql&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=c,cpp,js,python,html,css,mysql&theme=dark&perline=7" />
 
 <br/><br/>
 
-**Frameworks & Runtime**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark&perline=7" />
+
+<br/><br/>
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb&theme=dark&perline=7" />
 
 <br/><br/>
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark&perline=7" />
 
 </div>
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🛡️ [InsureIQ — AI-Powered Insurance Platform](https://github.com/Harshal-Tondare)
+> Intelligent platform that simplifies insurance selection using AI recommendations & policy comparisons.
+
+- Full-stack architecture with React frontend & Node/Express backend
+- AI-driven recommendation engine integrated via REST APIs
+- Secure auth, policy management & fully responsive dashboard
+- `React` `Redux` `Node.js` `MongoDB` `Express`
+
+---
+
+### 🎯 [Addovedi — Tech Fest Platform](https://github.com/Harshal-Tondare)
+> Official event portal for NIT Arunachal Pradesh's annual tech fest.
+
+- Dynamic event listings, registration flow & live countdown timers
+- Mobile-first responsive design with smooth animations
+- Clean component-based React architecture
+- `React` `CSS3` `JavaScript`
+
+---
 
 ### 🔷 [NEXUS — Interactive Consultancy Platform](https://github.com/Harshal-Tondare)
 > A responsive consultancy landing page with polished UX and dynamic interactions.
@@ -87,12 +113,11 @@ Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Aru
 
 <div align="center">
 
-<!-- ![Harshal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshal-tondare&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+[![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&theme=algolia&hide_border=true&count_private=true&show_icons=true)](https://github.com/harshal-tondare)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-tondare&layout=compact&theme=tokyonight&hide_border=true)-->
+<br/>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=Nunito&ext=heatmap)
-[![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&theme=algolia&hide_border=true&count_private=true)](https://github.com/harshal-tondare)
+![LeetCode Stats](https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0)
 
 
 </div>
@@ -103,9 +128,10 @@ Hey there! I'm **Harshal Tondare**, a pre-final year B.Tech student at **NIT Aru
 
 | 🏆 Achievement | 📅 Year |
 |---|---|
-| 2nd Runner-Up — Codathon, Addovedi Tech Fest (NIT AP) | 2025 |
-| Solved 400+ problems on LeetCode | Ongoing |
-| CGPA: 9.19 at NIT Arunachal Pradesh | Ongoing |
+| 🌐 Google Big Code 2026 — Finalist | 2026 |
+| 🥉 2nd Runner-Up — Codathon, Addovedi Tech Fest (NIT AP) | 2025 |
+| ⚡ 600+ problems on LeetCode · Contest Rating **1560** | Ongoing |
+| 🎓 CGPA: **9.14** at NIT Arunachal Pradesh | Ongoing |
 
 ---
 
