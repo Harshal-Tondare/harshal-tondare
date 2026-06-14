@@ -1,28 +1,20 @@
 <div align="center">
 
-<!-- Animated top banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=120&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=140&section=header&animation=twinkling" width="100%"/>
 
-<!-- Dot-matrix style name using typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=42&duration=1&pause=999999&color=00D9FF&center=true&vCenter=true&repeat=false&width=600&height=70&lines=HARSHAL+TONDARE" alt="Harshal Tondare" />
-
-<!-- Animated role switcher -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=7C83FD&center=true&vCenter=true&width=500&lines=Frontend+Developer;Full-Stack+Engineer;DSA+Problem+Solver+%7C+600%2B+Solved;Google+Big+Code+2026+Finalist;Building+clean%2C+fast+web+experiences" alt="Roles" />
-
-<br/>
-
-<!-- Quick stat pills -->
-![CGPA](https://img.shields.io/badge/CGPA-9.19%20%2F%2010-00D9FF?style=for-the-badge&labelColor=0d1117)
-![LeetCode](https://img.shields.io/badge/LeetCode-600%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&labelColor=0d1117)
-![Contest](https://img.shields.io/badge/Contest%20Rating-1560-orange?style=for-the-badge&labelColor=0d1117)
-![Google](https://img.shields.io/badge/Google%20Big%20Code-2026%20Finalist-4285F4?style=for-the-badge&logo=google&labelColor=0d1117)
+<!-- Big readable name -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&fontColor=FFFFFF&height=100&text=HARSHAL%20TONDARE&fontSize=54&fontAlign=50&fontAlignY=55&desc=Full%20Stack%20Web%20Developer&descAlign=50&descAlignY=80&descSize=16&animation=fadeIn" width="88%" style="border-radius:16px"/>
 
 <br/><br/>
 
-<!-- Social links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshal-tondare)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Harshal-03)
-[![Gmail](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaltondare03@gmail.com)
+<!-- Animated roles -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=700&color=A78BFA&center=true&vCenter=true&width=480&lines=Building+scalable+full-stack+applications;Google+Big+Code+2026+%E2%80%94+Finalist;600%2B+LeetCode+%7C+Contest+Rating+1560;NIT+Arunachal+Pradesh+%7C+CGPA+9.14;Open+to+SDE+Internships" alt="Roles" />
+
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshal-tondare)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Harshal-03)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaltondare03@gmail.com)
 
 </div>
 
@@ -30,120 +22,122 @@
 
 ---
 
-## `> whoami`
+## About Me
 
-```js
-const harshal = {
-  institution : "NIT Arunachal Pradesh",
-  degree      : "B.Tech ECE  +  Minor in Computer Science",
-  cgpa        : 9.19,
-  status      : "Pre-Final Year · Open to Internships",
-  focus       : ["Frontend Dev", "Full-Stack", "DSA & CP"],
-  achievements: [
-    "Google Big Code 2026 — Finalist",
-    "2nd Runner-Up · Codathon, Addovedi Tech Fest (NIT AP)",
-    "600+ LeetCode · Contest Rating 1560",
-  ],
-  contact     : "harshaltondare03@gmail.com"
-};
-```
+🎓 &nbsp; **NIT Arunachal Pradesh** — B.Tech ECE + Minor in Computer Science · **CGPA 9.14**
+💼 &nbsp; **Full Stack Web Developer** focused on clean UX, scalable backends & modern tooling
+🏆 &nbsp; **Google Big Code 2026 Finalist** · 2nd Runner-Up at Codathon, Addovedi Tech Fest
+⚡ &nbsp; **600+ LeetCode problems** solved · Contest Rating **1560**
+📍 &nbsp; Based in India · Pre-Final Year · **Open to Internships & Collaborations**
 
 ---
 
-## 🛠 Tech Arsenal
+## Tech Stack
 
 <div align="center">
 
-### ⬡ Languages
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,mysql&theme=dark&perline=6" />
-
-<br/><br/>
-
-### ⬡ Frameworks & Runtime
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,html,css&theme=dark&perline=7" />
 
 <br/><br/>
 
-### ⬡ Tools & Platforms
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark&perline=7" />
+
+<br/><br/>
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql&theme=dark&perline=7" />
+
+<br/><br/>
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark&perline=7" />
 
 </div>
 
 ---
 
-## 🚀 Projects
+## Projects
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🔷 NEXUS — Consultancy Platform
-> Interactive landing page with polished UX
+### 🛡️ InsureIQ
+**AI-powered insurance advisory platform**
 
-- ✦ Semantic **HTML5/CSS3** architecture with organized service showcases
-- ✦ Smooth scrolling, reveal animations & dynamic hover states
-- ✦ Fully responsive across all viewports
+An intelligent platform that simplifies insurance selection using AI recommendations, policy comparisons, and a clean user-facing dashboard.
 
-<br/>
+- Full-stack architecture with React frontend & Node/Express backend
+- AI-driven recommendation engine integrated via REST APIs
+- Secure auth, policy management & responsive UI
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-[**View Repo →**](https://github.com/Harshal-Tondare)
+[View Repo →](https://github.com/Harshal-Tondare)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌤️ Weather App
-> Real-time forecasting with live API integration
+### 🎯 Addovedi — Tech Fest Platform
+**Official tech fest website · NIT Arunachal Pradesh**
 
-- ✦ Live meteorological data via **REST + Fetch API**
-- ✦ Adaptive UI across desktop & mobile seamlessly
-- ✦ Clean JSON data parsing and error handling
+End-to-end event portal for NIT AP's annual tech fest — event listings, registrations, schedule, and team showcase.
 
-<br/>
+- Dynamic event cards, registration flow & countdown timers
+- Mobile-first responsive design with smooth animations
+- Clean component-based React architecture
 
-![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-[**View Repo →**](https://github.com/Harshal-Tondare)
+[View Repo →](https://github.com/Harshal-Tondare)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ✈️ Tourist Website
-> Vibrant travel portal with modern UI
+### 🔷 NEXUS — Consultancy Platform
+**Interactive consultancy landing page**
 
-- ✦ Dynamic card layout for destinations & packages
-- ✦ Immersive Flexbox/Grid responsive design
-- ✦ Rich typography and visual storytelling
+A polished, high-conversion consultancy website with smooth UX and dynamic interactions throughout.
 
-<br/>
+- Semantic HTML5/CSS3 with organized service showcases
+- Smooth scrolling, content reveals & dynamic hover effects
+- Responsive across all devices and viewports
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Grid](https://img.shields.io/badge/Flexbox%2FGrid-blueviolet?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-[**View Repo →**](https://github.com/Harshal-Tondare)
+[View Repo →](https://github.com/Harshal-Tondare)
 
 </td>
 <td width="50%" valign="top">
 
-<br/><br/><br/>
+### 🌤️ Weather App
+**Real-time weather forecasting**
 
-> 💡 **More projects coming soon.**
-> Currently building with **Node.js + Express** on the backend and levelling up in **full-stack development**.
+Live weather dashboard with API integration delivering accurate forecasts in a clean, responsive interface.
 
-<br/>
+- Live data via OpenWeather REST API + Fetch
+- Adaptive layout across desktop and mobile
+- Graceful error handling and loading states
 
-[![GitHub](https://img.shields.io/badge/See%20All%20Repos-181717?style=for-the-badge&logo=github)](https://github.com/Harshal-Tondare)
+![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+[View Repo →](https://github.com/Harshal-Tondare)
 
 </td>
 </tr>
@@ -151,50 +145,38 @@ const harshal = {
 
 ---
 
-## 🏅 Achievements
+## Achievements
 
 <div align="center">
 
-| &nbsp; | Achievement | Details |
-|:---:|:---|:---|
-| 🌐 | **Google Big Code 2026** | Finalist — Competitive Programming contest by Google |
-| 🥉 | **Codathon · Addovedi Tech Fest** | 2nd Runner-Up · NIT Arunachal Pradesh (2025) |
-| ⚡ | **LeetCode** | 600+ problems solved · Contest Rating **1560** |
-| 🎓 | **Academic Excellence** | CGPA **9.19 / 10** at NIT Arunachal Pradesh |
+| | Achievement | Year |
+|:---:|:---|:---:|
+| 🌐 | **Google Big Code 2026 — Finalist** | 2026 |
+| 🥉 | **2nd Runner-Up · Codathon, Addovedi Tech Fest (NIT AP)** | 2025 |
+| ⚡ | **600+ LeetCode problems · Contest Rating 1560** | Ongoing |
+| 🎓 | **CGPA 9.14 / 10 · NIT Arunachal Pradesh** | Ongoing |
 
 </div>
 
 ---
 
-## 📊 Stats
+## GitHub & LeetCode
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=harshal-tondare&theme=algolia&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&theme=midnight-purple&hide_border=true&count_private=true&show_icons=true" alt="GitHub Stats" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=harshal-tondare&theme=algolia&hide_border=true&count_private=true&show_icons=true" alt="GitHub Stats" />
-
-<br/><br/>
-
-<img src="https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=Share+Tech+Mono&ext=heatmap" alt="LeetCode Stats" />
+<img src="https://leetcard.jacoblin.cool/Harshal-03?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0" alt="LeetCode Stats" />
 
 </div>
 
 ---
 
-## 📬 Let's Connect
-
 <div align="center">
 
-**Open to SDE internships, collaborations, and interesting problems.**
-
-<br/>
-
-[![Email](https://img.shields.io/badge/harshaltondare03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaltondare03@gmail.com)
-&nbsp;
-[![Phone](https://img.shields.io/badge/+91%206909906316-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+916909906316)
+**harshaltondare03@gmail.com &nbsp;·&nbsp; +91 6909906316**
 
 <br/>
 
@@ -202,9 +184,8 @@ const harshal = {
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Harshal-Tondare&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=Harshal-Tondare&color=A78BFA&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
-<!-- Animated bottom wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer&animation=twinkling" width="100%"/>
