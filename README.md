@@ -18,7 +18,7 @@
 
 <img align="right" width="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-tondare&theme=midnight-purple&hide_border=true&layout=compact&langs_count=5" />
 
-I'm **Harshal Tondare**, a pre-final year **B.Tech ECE** student at **NIT Arunachal Pradesh** with a Minor in Computer Science.
+I'm **Harshal Tondare**, a final year **B.Tech ECE** student at **NIT Arunachal Pradesh** with a Minor in Computer Science.
 
 I build full-stack web applications and love tackling hard algorithmic problems — from crafting clean UIs in React to designing NLP pipelines that parse 50-page legal documents.
 
