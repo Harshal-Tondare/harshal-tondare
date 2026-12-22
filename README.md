@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&text=HARSHAL%20TONDARE&fontSize=52&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&desc=Full%20Stack%20Web%20Developer%20%E2%80%A2%20NIT%20Arunachal%20Pradesh&descAlign=50&descAlignY=64&descSize=15&descColor=A78BFA&animation=fadeIn&section=header" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=700&color=7C83FD&center=true&vCenter=true&width=460&lines=Building+scalable+full-stack+applications;Google+Big+Code+2026+%E2%80%94+Finalist;600%2B+LeetCode+%7C+Contest+Rating+1560;CGPA+9.14+%7C+Open+to+SDE+Internships" alt="Roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=700&color=7C83FD&center=true&vCenter=true&width=460&lines=Building+scalable+full-stack+applications;Google+Big+Code+2026+%E2%80%94+Finalist;900%2B+LeetCode+%7C+Contest+Rating+1751;CGPA+9.18+%7C+Open+to+SDE+Opportunities" alt="Roles" />
 
 <br/>
 
